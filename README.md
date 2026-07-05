@@ -6,7 +6,7 @@
 
 ## Video 1 — Korelasyon
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/merttdmrrADI/quant100/blob/main/1_Korelasyon.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/merttdmrr/quant100/blob/main/1_Korelasyon.ipynb)
 
 *"Portföyümü çeşitlendirdiğimi sanıyordum, yanılmışım."*
 
